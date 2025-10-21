@@ -1,0 +1,32 @@
+{
+  "name": "@gaman/rate-limit",
+  "version": "1.0.1",
+  "type": "module",
+  "main": "index.js",
+  "author": "angga7togk",
+  "license": "MIT",
+  "repository": {
+    "url": "git+https://github.com/GamanJS/rate-limit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GamanJS/rate-limit/issues"
+  },
+	"scripts": {
+		"build": "tsc -b -v",
+		"clean": "tsc -b --clean"
+	},
+  "homepage": "https://gaman.7togk.id",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  },
+  "peerDependencies": {
+    "ip-address": ">=10.0.1"
+  },
+  "devDependencies": {
+    "@gaman/common": "^1.2.8",
+    "@gaman/core": "^1.2.8",
+    "tsc-alias": "^1.8.16",
+    "typescript": "^5.9.3"
+  }
+}
